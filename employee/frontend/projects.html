@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>THDC EMPS — Projects</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-gray-100 text-gray-900 flex flex-col min-h-screen">
+  <!-- Header -->
+  <header class="bg-white shadow-md">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="index.html" class="text-2xl font-bold text-blue-600">THDC EMPS</a>
+      <nav class="hidden md:flex items-center space-x-6">
+        <a href="index.html" class="hover:text-blue-500 transition">Home</a>
+        <a href="about.html" class="hover:text-blue-500 transition">About Us</a>
+        <a href="admin.html" class="hover:text-blue-500 transition">Administrator</a>
+        <a href="employee.html" class="hover:text-blue-500 transition">Employee</a>
+        <a href="projects.html" class="hover:text-blue-500 transition">Projects</a>
+        <button id="login-btn" class="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-md shadow-sm transition">Sign In</button>
+      </nav>
+      <!-- Mobile menu button -->
+      <button id="mobile-menu-btn" class="md:hidden flex flex-col justify-center w-8 h-8">
+        <span class="block w-8 h-1 rounded bg-gray-900 mb-1"></span>
+        <span class="block w-8 h-1 rounded bg-gray-900 mb-1"></span>
+        <span class="block w-8 h-1 rounded bg-gray-900"></span>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-gray-50 py-4 shadow-inner rounded-b-lg">
+      <nav class="flex flex-col items-center space-y-2">
+        <a href="index.html" class="w-full text-center py-2 hover:bg-gray-200 rounded-md">Home</a>
+        <a href="about.html" class="w-full text-center py-2 hover:bg-gray-200 rounded-md">About Us</a>
+        <a href="admin.html" class="w-full text-center py-2 hover:bg-gray-200 rounded-md">Administrator</a>
+        <a href="employee.html" class="w-full text-center py-2 hover:bg-gray-200 rounded-md">Employee</a>
+        <a href="projects.html" class="w-full text-center py-2 hover:bg-gray-200 rounded-md">Projects</a>
+        <button id="mobile-login-btn" class="w-11/12 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-md shadow-sm transition">Sign In</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-grow max-w-6xl mx-auto p-4 md:p-8">
+    <section class="bg-white p-6 rounded-lg shadow-md">
+      <h1 class="text-3xl font-bold mb-4">Projects</h1>
+      <p class="text-gray-700 mb-4">
+        Here are some of the key projects managed by our team.
+      </p>
+      <ul class="list-disc list-inside space-y-2 text-gray-800">
+        <li>Tehri Hydro Power Complex</li>
+        <li>Koteshwar Hydro Electric Project</li>
+        <li>Vishnugad-Pipalkoti Hydro Electric Project</li>
+        <li>Dhakmar Power Plant</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Footer (always at bottom) -->
+  <footer class="bg-black text-white py-4 text-center">
+    <div class="max-w-6xl mx-auto">
+      <p>THDC Employee Management System. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Shared App -->
+  <script type="module" src="./assets/app.js"></script>
+</body>
+</html>

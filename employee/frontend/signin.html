@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THDC EMPS — Sign In</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100 min-h-screen flex items-center justify-center">
+
+  <div class="w-full max-w-md bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md">
+    <h2 class="text-2xl font-bold mb-6 text-center">Sign In</h2>
+
+    <!-- Role Selection -->
+    <div class="flex justify-around mb-6">
+      <button id="employee-tab" class="px-4 py-2 bg-blue-600 text-white rounded-md">Employee</button>
+      <button id="admin-tab" class="px-4 py-2 bg-gray-300 dark:bg-gray-600 text-white rounded-md">Administrator</button>
+    </div>
+
+    <!-- Employee Form -->
+    <form id="employee-form" class="space-y-4">
+      <input type="text" placeholder="Employee Name" class="w-full px-3 py-2 border rounded-md">
+      <input type="text" placeholder="Employee ID" class="w-full px-3 py-2 border rounded-md">
+      <input type="email" placeholder="Employee Email" class="w-full px-3 py-2 border rounded-md">
+      <input type="password" placeholder="Password" class="w-full px-3 py-2 border rounded-md">
+      <button type="submit" class="w-full py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-md">Sign In</button>
+    </form>
+
+    <!-- Administrator Form (hidden by default) -->
+    <form id="admin-form" class="space-y-4 hidden">
+      <input type="text" placeholder="Administrator Name" class="w-full px-3 py-2 border rounded-md">
+      <input type="text" placeholder="Administrator ID" class="w-full px-3 py-2 border rounded-md">
+      <input type="email" placeholder="Administrator Email" class="w-full px-3 py-2 border rounded-md">
+      <input type="password" placeholder="Password" class="w-full px-3 py-2 border rounded-md">
+      <button type="submit" class="w-full py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-md">Sign In</button>
+    </form>
+  </div>
+
+  <script>
+    const empTab = document.getElementById("employee-tab");
+    const adminTab = document.getElementById("admin-tab");
+    const empForm = document.getElementById("employee-form");
+    const adminForm = document.getElementById("admin-form");
+
+    empTab.addEventListener("click", () => {
+      empForm.classList.remove("hidden");
+      adminForm.classList.add("hidden");
+      empTab.classList.add("bg-blue-600");
+      adminTab.classList.remove("bg-blue-600");
+      adminTab.classList.add("bg-gray-300", "dark:bg-gray-600");
+    });
+
+    adminTab.addEventListener("click", () => {
+      empForm.classList.add("hidden");
+      adminForm.classList.remove("hidden");
+      adminTab.classList.add("bg-blue-600");
+      empTab.classList.remove("bg-blue-600");
+      empTab.classList.add("bg-gray-300", "dark:bg-gray-600");
+    });
+  </script>
+
+</body>
+</html>
